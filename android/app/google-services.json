@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "951145568610",
+    "project_id": "chattingapp-7911f",
+    "storage_bucket": "chattingapp-7911f.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:951145568610:android:c649bb4b0c107db425743b",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_chatapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCtkV4HLgL-ixkm_YFq5Ct4HFUiCZBUy-w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
